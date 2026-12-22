@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below. The DOI is that of version 1.0.0, used in the article."
+message: "If you use this software, please cite it as below. The DOI is that of version 1.1.0, used in the revised article."
 title: "vosa: Variance-Optimized Saliences Analysis for Multiblock Data"
-version: 1.1.0
-doi: 10.5281/zenodo.24531478
+version: 1.1.1
+doi: 10.5281/zenodo.25521992
 date-released: 2026-12-22
 license: MIT
 type: software

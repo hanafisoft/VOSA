@@ -1,6 +1,6 @@
 # vosa (Python) — Variance-Optimized Saliences Analysis for multiblock data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24531478.svg)](https://doi.org/10.5281/zenodo.24531478)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25521992.svg)](https://doi.org/10.5281/zenodo.25521992)
 
 Python version of the R package `vosa` (same repository), accompanying the article *VOSA : analyse des saliences à variance optimisée dans le modèle INDSCAL* (Ballah Houssein, Galharret and Hanafi, 2026). Same functions, same arguments and same outputs as the R package.
 
@@ -83,7 +83,7 @@ pytest tests
 
 ## Citation
 
-Ballah Houssein, S., Galharret, J.-M. and Hanafi, M. (2026). vosa: Variance-Optimized Saliences Analysis for Multiblock Data. R and Python packages, version 1.0.0. https://github.com/hanafisoft/VOSA. doi:[10.5281/zenodo.24531478](https://doi.org/10.5281/zenodo.24531478)
+Ballah Houssein, S., Galharret, J.-M. and Hanafi, M. (2026). vosa: Variance-Optimized Saliences Analysis for Multiblock Data. R and Python packages, version 1.1.0. https://github.com/hanafisoft/VOSA. doi:[10.5281/zenodo.25521992](https://doi.org/10.5281/zenodo.25521992)
 
 ## License
 

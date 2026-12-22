@@ -1,3 +1,7 @@
+# vosa 1.1.1
+
+* DOI of the archived version 1.1.0 (Zenodo): 10.5281/zenodo.25521992, added to the citation (`citation("vosa")`, `CITATION.cff`) and to the READMEs. The DOI of version 1.0.0 (10.5281/zenodo.24531478) remains valid for the first submission.
+
 # vosa 1.1.0
 
 * Reproduction scripts (R and Python) extended to the five data sets of the revised article: the wines of Williams and Langron (1984), given in the scripts, and NIR soil (Rinnan and Rinnan, 2007, file `NIRsoil.mat`) are added to the metabolomic data fusion, Potato and breast.TCGA.

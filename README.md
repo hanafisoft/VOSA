@@ -1,6 +1,6 @@
 # vosa — Variance-Optimized Saliences Analysis for multiblock data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24531478.svg)](https://doi.org/10.5281/zenodo.24531478)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25521992.svg)](https://doi.org/10.5281/zenodo.25521992)
 
 R package accompanying the article *VOSA : analyse des saliences à variance optimisée dans le modèle INDSCAL* (Ballah Houssein, Galharret and Hanafi, 2026).
 
@@ -18,7 +18,7 @@ contains CPCA (alpha = 0), INDORT / orthogonal INDSCAL (alpha = 1/2, simultaneou
 remotes::install_github("hanafisoft/VOSA")
 
 # or from the source archive
-install.packages("vosa_1.1.0.tar.gz", repos = NULL, type = "source")
+install.packages("vosa_1.1.1.tar.gz", repos = NULL, type = "source")
 ```
 
 Source code: https://github.com/hanafisoft/VOSA (issues: https://github.com/hanafisoft/VOSA/issues).
@@ -83,7 +83,7 @@ The script lists the data files needed (five data sets: metabolomic data fusion,
 
 Please cite:
 
-Ballah Houssein, S., Galharret, J.-M. and Hanafi, M. (2026). vosa: Variance-Optimized Saliences Analysis for Multiblock Data. R and Python packages, version 1.0.0. https://github.com/hanafisoft/VOSA. doi:[10.5281/zenodo.24531478](https://doi.org/10.5281/zenodo.24531478)
+Ballah Houssein, S., Galharret, J.-M. and Hanafi, M. (2026). vosa: Variance-Optimized Saliences Analysis for Multiblock Data. R and Python packages, version 1.1.0. https://github.com/hanafisoft/VOSA. doi:[10.5281/zenodo.25521992](https://doi.org/10.5281/zenodo.25521992)
 
 In R: `citation("vosa")`.
 
