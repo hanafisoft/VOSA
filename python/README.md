@@ -72,7 +72,7 @@ Attribute names (`fit.saliences`, `fit.resume`, ...) stay in French, so a script
 python scripts/reproduire_article.py <data folder> <results folder> [fr|en]
 ```
 
-The data files and their sources are listed at the top of the script. The tables of saliences (R = 1 and R = 2), the paired tests and the bounds of the article are reproduced to the third decimal. The random starts differ from those of R, so INDORT and VOSA may differ in sign or, in rare cases, reach another local optimum; CPCA, STATIS and the canonical factorization are identical.
+The data files and their sources are listed at the top of the script (five data sets: metabolomic data fusion, Potato, breast.TCGA, wines and NIR soil). The tables of saliences (R = 1 and R = 2), the ratios, the heterogeneity, the paired tests, the bounds and the performance of the SPA algorithm of the article are reproduced exactly. The random starts differ from those of R, so INDORT and VOSA may differ in sign or, in rare cases, reach another local optimum; CPCA, STATIS and the canonical factorization are identical.
 
 ## Tests
 

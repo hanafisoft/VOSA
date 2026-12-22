@@ -1,3 +1,9 @@
+# vosa 1.1.0
+
+* Reproduction scripts (R and Python) extended to the five data sets of the revised article: the wines of Williams and Langron (1984), given in the scripts, and NIR soil (Rinnan and Rinnan, 2007, file `NIRsoil.mat`) are added to the metabolomic data fusion, Potato and breast.TCGA.
+* The scripts also write the ratios of the text (`indicateurs.csv`), the comparison of VOSA with the first principal component of each block (`vosa_cp1.csv`), the share of the heterogeneity for R = 1 to 3 (`heterogeneite.csv`) and the performance of the SPA algorithm (`performance_spa.csv`).
+* No change in the functions of the package.
+
 # vosa 1.0.1
 
 * DOI of the archived version 1.0.0 (Zenodo): 10.5281/zenodo.24531478, added to the citation (`citation("vosa")`, `CITATION.cff`) and to the READMEs.

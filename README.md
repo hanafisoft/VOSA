@@ -18,7 +18,7 @@ contains CPCA (alpha = 0), INDORT / orthogonal INDSCAL (alpha = 1/2, simultaneou
 remotes::install_github("hanafisoft/VOSA")
 
 # or from the source archive
-install.packages("vosa_1.0.0.tar.gz", repos = NULL, type = "source")
+install.packages("vosa_1.1.0.tar.gz", repos = NULL, type = "source")
 ```
 
 Source code: https://github.com/hanafisoft/VOSA (issues: https://github.com/hanafisoft/VOSA/issues).
@@ -77,7 +77,7 @@ Element names of the objects (`fit$saliences`, `fit$resume`, ...) stay in French
 file.edit(system.file("scripts", "reproduire_article.R", package = "vosa"))
 ```
 
-The script lists the data files needed and writes all tables, figures and canonical factorizations of the article.
+The script lists the data files needed (five data sets: metabolomic data fusion, Potato, breast.TCGA, wines and NIR soil) and writes all tables, figures and canonical factorizations of the article, including the performance of the SPA algorithm. The tables of saliences, ratios, heterogeneity and bounds are identical in R and Python; the performance of SPA depends on the random starts, and the values of the article are those of the Python script.
 
 ## Citation
 
